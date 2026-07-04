@@ -19,7 +19,7 @@ website:
           text: Overview
         - href: Projects/HealthcareBNs.qmd
           text: Bayesian Networks & their Healthcare Applications 
-      - Certifications
+      - Certifications.qmd
       - Blog.qmd 
       
 format:
