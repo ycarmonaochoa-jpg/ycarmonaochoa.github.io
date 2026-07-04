@@ -1,0 +1,32 @@
+---
+title: "Yatziri I. Carmona Ochoa"
+image: "Yatziri's Headshot.jpg"
+about:
+  template: jolla
+  image-shape: round
+  image-width: 15em
+  links:
+    - text: Email
+      icon: envelope
+      href: mailto:ycarmonaochoa@gmail.com
+    - text: Github
+      icon: github
+      href: https://github.com/ycarmonaochoa
+    - text: LinkedIn
+      icon: linkedin
+      href: www.linkedin.com/in/yatziri-carmona-ochoa-b516102b7
+---
+
+*Machine Learning Engineer*
+
+## Education
+
+Master of Science in Statistics and Machine Learning, Claremont Graduate University | 2027
+
+Bachelor of Arts in Mathematics, Pomona College | 2026
+
+Associate of Science in Mathematics, Chaffey College | 2023
+
+## Resume
+
+## Curriculum Vitae

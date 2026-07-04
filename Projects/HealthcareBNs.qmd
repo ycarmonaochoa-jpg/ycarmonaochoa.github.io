@@ -1,0 +1,15 @@
+---
+title: "An Exploration of Bayesian Networks in the Field of Healthcare"
+---
+
+My undergraduate thesis completed at Pomona College under the guidance of my advisor, Alejandra Castillo.
+
+## Abstract
+
+## Literature Review
+
+## Methods
+
+## Results
+
+## Conclusion

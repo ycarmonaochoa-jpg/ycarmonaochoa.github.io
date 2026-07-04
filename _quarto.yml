@@ -1,0 +1,34 @@
+project:
+  type: website
+  output-dir: docs
+
+website:
+  title: "ycarmonaochoa.github.io"
+  navbar:
+    background: primary
+    search: true
+    left:
+      - href: index.qmd
+        text: " "
+        icon: house-door-fill
+      - about.qmd
+      - Courses.qmd
+      - text: Projects
+        menu:
+        - href: Projects.qmd
+          text: Overview
+        - href: Projects/HealthcareBNs.qmd
+          text: Bayesian Networks & their Healthcare Applications 
+      - Certifications
+      - Blog.qmd
+      
+format:
+  html:
+    theme:
+      - cosmo
+      - brand
+    css: styles.css
+    toc: true
+
+
+
